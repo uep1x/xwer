@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+      <meta charset="UTF-8">
+      <title>PDF Report "{{ report_title }}" | XWerTool</title>
+      <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            margin: 0;
+        }
+        #report {
+            margin-top: 2vh;
+            margin-left: 5vw;
+            width: 90vw;
+        }
+        hr {
+            border-radius: 4px;
+            margin-top: 2vh;
+            border-top: 4px solid #e2e228;
+        }
+        pre {
+            margin-top: 2vh;
+            font-family: monospace;
+            white-space: pre-wrap;
+            word-wrap: break-word;
+            margin-left: 3vw;
+        }
+        h2 {
+            margin-top: 2vh;
+        }
+      </style>
+    </head>
+    <body>
+        <div id="report">
+            <hr>
+            <h2>{{ report_title }}</h2>
+            <pre><code>{{ report_data }}</code></pre>
+            <hr>
+        </div>
+    </body>
+</html>
